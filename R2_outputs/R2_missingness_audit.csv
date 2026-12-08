@@ -1,0 +1,4 @@
+variable,n_missing,pct_of_eligible
+hs-CRP (crp_mgL),1442,5.3
+PHQ-9 total (any item missing),1849,6.8
+Survey weight / PSU / strata,0,0

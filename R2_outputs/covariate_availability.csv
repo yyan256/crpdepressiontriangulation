@@ -1,0 +1,71 @@
+group,cycle,file,vars,available,found_vars,note
+Acute infection,2005-2006,HSQ_D,HSD010,TRUE,HSD010,Self-rated health only; NHANES has no direct acute-infection field — document as unavailable
+Acute infection,2007-2008,HSQ_E,HSD010,TRUE,HSD010,Self-rated health only; NHANES has no direct acute-infection field — document as unavailable
+Acute infection,2009-2010,HSQ_F,HSD010,TRUE,HSD010,Self-rated health only; NHANES has no direct acute-infection field — document as unavailable
+Acute infection,2015-2016,HSQ_I,HSD010,TRUE,HSD010,Self-rated health only; NHANES has no direct acute-infection field — document as unavailable
+Acute infection,2017-2018,HSQ_J,HSD010,TRUE,HSD010,Self-rated health only; NHANES has no direct acute-infection field — document as unavailable
+Arthritis,2005-2006,MCQ_D,MCQ160A/MCQ195/MCQ196,TRUE,MCQ160A,Arthritis ever told; MCQ195/196 (RA/gout) availability varies by cycle
+Arthritis,2007-2008,MCQ_E,MCQ160A/MCQ195/MCQ196,TRUE,MCQ160A,Arthritis ever told; MCQ195/196 (RA/gout) availability varies by cycle
+Arthritis,2009-2010,MCQ_F,MCQ160A/MCQ195/MCQ196,TRUE,MCQ160A,Arthritis ever told; MCQ195/196 (RA/gout) availability varies by cycle
+Arthritis,2015-2016,MCQ_I,MCQ160A/MCQ195/MCQ196,TRUE,"MCQ160A,MCQ195",Arthritis ever told; MCQ195/196 (RA/gout) availability varies by cycle
+Arthritis,2017-2018,MCQ_J,MCQ160A/MCQ195/MCQ196,TRUE,"MCQ160A,MCQ195",Arthritis ever told; MCQ195/196 (RA/gout) availability varies by cycle
+CHD/CHF,2005-2006,MCQ_D,MCQ160B/MCQ160C,TRUE,"MCQ160B,MCQ160C","CHF (B), CHD (C) ever told"
+CHD/CHF,2007-2008,MCQ_E,MCQ160B/MCQ160C,TRUE,"MCQ160B,MCQ160C","CHF (B), CHD (C) ever told"
+CHD/CHF,2009-2010,MCQ_F,MCQ160B/MCQ160C,TRUE,"MCQ160B,MCQ160C","CHF (B), CHD (C) ever told"
+CHD/CHF,2015-2016,MCQ_I,MCQ160B/MCQ160C,TRUE,"MCQ160B,MCQ160C","CHF (B), CHD (C) ever told"
+CHD/CHF,2017-2018,MCQ_J,MCQ160B/MCQ160C,TRUE,"MCQ160B,MCQ160C","CHF (B), CHD (C) ever told"
+COPD,2005-2006,MCQ_D,MCQ160E,TRUE,MCQ160E,Emphysema/COPD ever told
+COPD,2007-2008,MCQ_E,MCQ160E,TRUE,MCQ160E,Emphysema/COPD ever told
+COPD,2009-2010,MCQ_F,MCQ160E,TRUE,MCQ160E,Emphysema/COPD ever told
+COPD,2015-2016,MCQ_I,MCQ160E,TRUE,MCQ160E,Emphysema/COPD ever told
+COPD,2017-2018,MCQ_J,MCQ160E,TRUE,MCQ160E,Emphysema/COPD ever told
+Cancer,2005-2006,MCQ_D,MCQ220,TRUE,MCQ220,Cancer/malignancy ever told
+Cancer,2007-2008,MCQ_E,MCQ220,TRUE,MCQ220,Cancer/malignancy ever told
+Cancer,2009-2010,MCQ_F,MCQ220,TRUE,MCQ220,Cancer/malignancy ever told
+Cancer,2015-2016,MCQ_I,MCQ220,TRUE,MCQ220,Cancer/malignancy ever told
+Cancer,2017-2018,MCQ_J,MCQ220,TRUE,MCQ220,Cancer/malignancy ever told
+Diabetes,2005-2006,DIQ_D,DIQ010,TRUE,DIQ010,Diagnosed diabetes (yes/no/borderline)
+Diabetes,2007-2008,DIQ_E,DIQ010,TRUE,DIQ010,Diagnosed diabetes (yes/no/borderline)
+Diabetes,2009-2010,DIQ_F,DIQ010,TRUE,DIQ010,Diagnosed diabetes (yes/no/borderline)
+Diabetes,2015-2016,DIQ_I,DIQ010,TRUE,DIQ010,Diagnosed diabetes (yes/no/borderline)
+Diabetes,2017-2018,DIQ_J,DIQ010,TRUE,DIQ010,Diagnosed diabetes (yes/no/borderline)
+Food insecurity,2005-2006,FSQ_D,FSDHH,FALSE,"","Household food security category (0-10 raw, 1-4 cat); availability varies by cycle"
+Food insecurity,2007-2008,FSQ_E,FSDHH,TRUE,FSDHH,"Household food security category (0-10 raw, 1-4 cat); availability varies by cycle"
+Food insecurity,2009-2010,FSQ_F,FSDHH,TRUE,FSDHH,"Household food security category (0-10 raw, 1-4 cat); availability varies by cycle"
+Food insecurity,2015-2016,FSQ_I,FSDHH,TRUE,FSDHH,"Household food security category (0-10 raw, 1-4 cat); availability varies by cycle"
+Food insecurity,2017-2018,FSQ_J,FSDHH,TRUE,FSDHH,"Household food security category (0-10 raw, 1-4 cat); availability varies by cycle"
+Food insecurity (FSDD),2005-2006,FSQ_D,FSDD,FALSE,"",Alternative household food security variable in early cycles
+Food insecurity (FSDD),2007-2008,FSQ_E,FSDD,FALSE,"",Alternative household food security variable in early cycles
+Food insecurity (FSDD),2009-2010,FSQ_F,FSDD,FALSE,"",Alternative household food security variable in early cycles
+Food insecurity (FSDD),2015-2016,FSQ_I,FSDD,FALSE,"",Alternative household food security variable in early cycles
+Food insecurity (FSDD),2017-2018,FSQ_J,FSDD,FALSE,"",Alternative household food security variable in early cycles
+Liver,2005-2006,MCQ_D,MCQ160L/MCQ170K,TRUE,"MCQ160L,MCQ170K",Liver condition (L) / gallbladder (K); availability varies
+Liver,2007-2008,MCQ_E,MCQ160L/MCQ170K,TRUE,"MCQ160L,MCQ170K",Liver condition (L) / gallbladder (K); availability varies
+Liver,2009-2010,MCQ_F,MCQ160L/MCQ170K,TRUE,"MCQ160L,MCQ170K",Liver condition (L) / gallbladder (K); availability varies
+Liver,2015-2016,MCQ_I,MCQ160L/MCQ170K,TRUE,"MCQ160L,MCQ170K",Liver condition (L) / gallbladder (K); availability varies
+Liver,2017-2018,MCQ_J,MCQ160L/MCQ170K,TRUE,"MCQ160L,MCQ170K",Liver condition (L) / gallbladder (K); availability varies
+Pregnancy,2005-2006,DEMO_D,RIDEXPRG,TRUE,RIDEXPRG,Pregnancy status at exam; females 20-44 only
+Pregnancy,2007-2008,DEMO_E,RIDEXPRG,TRUE,RIDEXPRG,Pregnancy status at exam; females 20-44 only
+Pregnancy,2009-2010,DEMO_F,RIDEXPRG,TRUE,RIDEXPRG,Pregnancy status at exam; females 20-44 only
+Pregnancy,2015-2016,DEMO_I,RIDEXPRG,TRUE,RIDEXPRG,Pregnancy status at exam; females 20-44 only
+Pregnancy,2017-2018,DEMO_J,RIDEXPRG,TRUE,RIDEXPRG,Pregnancy status at exam; females 20-44 only
+Rx-prescriptions,2005-2006,RXQ_RX_D,RXDDRGID/RXDDAYS/RXDCOUNT,TRUE,"RXDDRGID,RXDDAYS,RXDCOUNT",Prescription medications in past 30 days; match antidepressants / corticosteroids / NSAIDs by RXDDRGID
+Rx-prescriptions,2007-2008,RXQ_RX_E,RXDDRGID/RXDDAYS/RXDCOUNT,TRUE,"RXDDRGID,RXDDAYS,RXDCOUNT",Prescription medications in past 30 days; match antidepressants / corticosteroids / NSAIDs by RXDDRGID
+Rx-prescriptions,2009-2010,RXQ_RX_F,RXDDRGID/RXDDAYS/RXDCOUNT,TRUE,"RXDDRGID,RXDDAYS,RXDCOUNT",Prescription medications in past 30 days; match antidepressants / corticosteroids / NSAIDs by RXDDRGID
+Rx-prescriptions,2015-2016,RXQ_RX_I,RXDDRGID/RXDDAYS/RXDCOUNT,TRUE,"RXDDRGID,RXDDAYS,RXDCOUNT",Prescription medications in past 30 days; match antidepressants / corticosteroids / NSAIDs by RXDDRGID
+Rx-prescriptions,2017-2018,RXQ_RX_J,RXDDRGID/RXDDAYS/RXDCOUNT,TRUE,"RXDDRGID,RXDDAYS,RXDCOUNT",Prescription medications in past 30 days; match antidepressants / corticosteroids / NSAIDs by RXDDRGID
+Stroke,2005-2006,MCQ_D,MCQ160F,TRUE,MCQ160F,Stroke ever told
+Stroke,2007-2008,MCQ_E,MCQ160F,TRUE,MCQ160F,Stroke ever told
+Stroke,2009-2010,MCQ_F,MCQ160F,TRUE,MCQ160F,Stroke ever told
+Stroke,2015-2016,MCQ_I,MCQ160F,TRUE,MCQ160F,Stroke ever told
+Stroke,2017-2018,MCQ_J,MCQ160F,TRUE,MCQ160F,Stroke ever told
+Thyroid,2005-2006,MCQ_D,MCQ160M,TRUE,MCQ160M,Thyroid problem ever told; availability varies
+Thyroid,2007-2008,MCQ_E,MCQ160M,TRUE,MCQ160M,Thyroid problem ever told; availability varies
+Thyroid,2009-2010,MCQ_F,MCQ160M,TRUE,MCQ160M,Thyroid problem ever told; availability varies
+Thyroid,2015-2016,MCQ_I,MCQ160M,TRUE,MCQ160M,Thyroid problem ever told; availability varies
+Thyroid,2017-2018,MCQ_J,MCQ160M,TRUE,MCQ160M,Thyroid problem ever told; availability varies
+WBC,2005-2006,CBC_D,LBXWBCSI/LBXNE/LBXLY,TRUE,LBXWBCSI,WBC count and differential for NLR construction
+WBC,2007-2008,CBC_E,LBXWBCSI/LBXNE/LBXLY,TRUE,LBXWBCSI,WBC count and differential for NLR construction
+WBC,2009-2010,CBC_F,LBXWBCSI/LBXNE/LBXLY,TRUE,LBXWBCSI,WBC count and differential for NLR construction
+WBC,2015-2016,CBC_I,LBXWBCSI/LBXNE/LBXLY,TRUE,LBXWBCSI,WBC count and differential for NLR construction
+WBC,2017-2018,CBC_J,LBXWBCSI/LBXNE/LBXLY,TRUE,LBXWBCSI,WBC count and differential for NLR construction

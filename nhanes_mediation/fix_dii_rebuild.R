@@ -11,7 +11,7 @@ dii_ref <- data.frame(
   param  = c("energy","protein","total_fat","sat_fat","trans_fat","cholesterol",
              "carbohydrate","fiber","vit_b6","vit_b12","vit_c","vit_d","vit_e",
              "iron","magnesium","zinc","alcohol"),
-  var    = c("DR1TKCAL","DR1TPROT","DR1TTFAT","DR1TSFAT","DR1TTRF","DR1TCHOL",
+  var    = c("DR1TKCAL","DR1TPROT","DR1TTFAT","DR1TSFAT","DR1TFA","DR1TCHOL",
              "DR1TCARB","DR1TFIBE","DR1TVB6","DR1TVB12","DR1TVC","DR1TVD","DR1TATOC",
              "DR1TIRON","DR1TMAGN","DR1TZINC","DR1TALCO"),
   effect = c( 0.180, 0.021, 0.298, 0.373, 0.229, 0.110,

@@ -1,0 +1,3 @@
+group,n,age_mean,female_pct,nhwhite_pct,lessHS_pct,PIR_mean,PIR_miss_pct,BMI_mean,BMI_miss_pct,DII_mean,crp_geomean,crp_obs_pct,phq_obs_pct,smoker_pct
+Included,24019,48,50.9,43.5,10.8,2.52,8.4,29.2,0.9,0.58,1.9,100,100,100
+Excluded,3032,47.9,55.7,33.4,16,2.27,13.2,28.5,3.9,0.6,1.9,52.4,39,99.9

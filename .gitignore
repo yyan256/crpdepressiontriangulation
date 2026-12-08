@@ -16,6 +16,10 @@
 # --- Exceptions: MR instrument lists are small and must be versioned ---
 !instruments/*.csv
 
+# --- Exceptions: R2 final results and sample flow (reproducibility-critical) ---
+!R2_outputs/*.csv
+!nhanes_mediation/sample_flow.csv
+
 # --- R ---
 .Rhistory
 .RData
