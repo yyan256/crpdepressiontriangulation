@@ -19,6 +19,7 @@
 # --- Exceptions: R2 final results and sample flow (reproducibility-critical) ---
 !R2_outputs/*.csv
 !nhanes_mediation/sample_flow.csv
+!audit_log.txt
 
 # --- R ---
 .Rhistory
