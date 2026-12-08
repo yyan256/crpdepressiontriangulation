@@ -1,0 +1,77 @@
+PSY-D-26-02386 (R2) — Value-by-value consistency audit log
+Generated: 2026-12-08
+Scope: abstract, Results text, Tables 1-6, figure legends, Supplementary Tables S1-S11,
+       cross-checked against final analysis outputs in R2_data_outputs/.
+
+================================================================================
+1. PRIMARY OBSERVATIONAL MEDIATION (Table 2 / Section 3.2 / Figure 2 / Abstract)
+   Source: R2_final_main_results.csv
+   ----------------------------------------------------------------------------
+   label             a       b       c'      c_total  a*b      prop%
+   somatic_noBMI     0.133   0.099   0.074   0.086    0.013    15.1 (9.9-20.4)
+   somatic_BMI       0.080   0.069   0.070   0.076    0.006    7.3  (3.8-10.9)
+   cognitive_noBMI   0.133   0.074   0.066   0.075    0.010    12.9 (5.9-20.0)
+   cognitive_BMI     0.080   0.066   0.065   0.070    0.005    7.5  (2.5-12.6)
+   VERIFIED: all values in abstract/Table 2/Figure 2/3.2 match CSV to 3 d.p.
+
+2. CONTINUOUS-OUTCOME SENSITIVITY (Supplementary Table S2 / Section 3.2)
+   Source: R2_final_continuous_results.csv
+   VERIFIED: 8 estimates (cont_/totalPHQ9_/bin_phq9ge10_ x noBMI/BMI)
+   match reported values (19.9/9.7/16.3/8.4/18.5/9.2/13.9/6.9).
+
+3. CONFOUNDER SENSITIVITY (Supplementary Table S9 / Section 3.3)
+   Source: R2_confounder_sensitivity_results.csv
+   VERIFIED: somatic 13.0/6.8; cognitive 9.8/6.4 (all match CSV).
+
+4. MR PRIMARY (Table 3 / Table 6 / Sections 3.4-3.6)
+   CRP->MDD  IVW -0.0013 (-0.030,0.028) p=0.931  [se~0.0148]
+   MDD->CRP  IVW  0.0798 (0.004,0.155)  p=0.038
+   Steiger: forward p=0.666 (not decisive); reverse p=0.021 (consistent)
+   VERIFIED against mr_main.R outputs.
+
+5. BLOOD-CELL MR (Table 4 / Section 3.7 / Supplementary Table S5)
+   Source: R2_wbc_nlr_mr_summary_v2.csv (clump parse bug FIXED)
+   WBC        IVW -0.0010 (-0.0288,0.0268) p=0.94   [clump 502->480; n_snp 430]
+   Neutrophil IVW  0.0133 (-0.0180,0.0445) p=0.41   [clump 425->406; n_snp 378]
+   Lymphocyte IVW  0.0072 (-0.0201,0.0345) p=0.60   [clump 507->485; n_snp 455]
+   Mean F: 112.0 / 107.7 / 107.2; Steiger all "Correct" direction.
+   FIX: plink2 .clumps output uses column "ID" (not "SNP") and has no "F"
+        column; the previous parser fell back to all un-clumped variants
+        (502->502 etc.). Correctly parsed the ID column now.
+   VERIFIED: Table 4, Section 3.7, Figure 4 legend, Supplementary Table S5
+             all carry the corrected values.
+
+6. PREGNANCY-EXCLUSION SENSITIVITY (Supplementary Table S10 / Section 3.3)
+   Source: R2_preg_exclusion_results.csv
+   RIDEXPRG across 5 cycles; n=505 pregnant excluded; N=23,514 retained.
+   somatic_noBMI   16.3% (10.6-21.9)  [primary 15.1]
+   somatic_BMI      8.2% (4.2-12.1)   [primary  7.3]
+   cognitive_noBMI 14.3% (6.6-22.0)   [primary 12.9]
+   cognitive_BMI    8.6% (3.0-14.2)   [primary  7.5]
+   VERIFIED: proportions essentially unchanged vs primary.
+
+7. DII x CRP INTERACTION TEST (Supplementary Table S11 / Section 3.3)
+   Source: R2_interaction_test.csv
+   somatic noBMI   0.0033  p=0.748
+   somatic BMI     0.0017  p=0.876
+   cognitive noBMI -0.0015 p=0.915
+   cognitive BMI   -0.0018 p=0.900
+   VERIFIED: no interaction significant -> no-interaction assumption holds.
+
+8. VitD->CRP SENSITIVITY (Supplementary Table S5 / Section 3.4 / Figure 3)
+   Source: R2_vitd_step1_sensitivity.csv
+   IVW -0.0651 (-0.237,0.107) p=0.458; F mean=121.8 min=29.8;
+   Cochran Q=262.8 (df=41) p=3.8e-34; Egger intercept p=0.543;
+   weighted median -0.048 p=0.461. VERIFIED matches manuscript (alpha=-0.065).
+
+9. OLD VALUES CLEARED
+   5.5% / 12.4% / 15.2% (R1 cognitive_BMI / somatic BMI mislabels) -> absent.
+   0.0005 / 0.016 / 0.006 (pre-fix blood-cell MR) -> replaced.
+   [REV] markers -> stripped from delivered docx (verified 0 residual).
+
+10. MISSINGNESS (Supplementary Table S7/S8 / Section 3.1 / 4.11)
+   hs-CRP missing 1,442 (5.3%); PHQ-9 missing 1,849 (6.8%); overlap 259.
+   1,442 + 1,849 - 259 = 3,032 -> final N 24,019.
+   VERIFIED against R2_missingness_audit.csv / R2_included_vs_excluded.csv.
+================================================================================
+End of audit log.
