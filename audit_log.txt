@@ -35,6 +35,12 @@ Scope: abstract, Results text, Tables 1-6, figure legends, Supplementary Tables 
    Neutrophil IVW  0.0133 (-0.0180,0.0445) p=0.41   [clump 425->406; n_snp 378]
    Lymphocyte IVW  0.0072 (-0.0201,0.0345) p=0.60   [clump 507->485; n_snp 455]
    Mean F: 112.0 / 107.7 / 107.2; Steiger all "Correct" direction.
+   NOTE (exploratory, not tabulated in manuscript): Cochran's Q is large
+        for the blood-cell traits (WBC Q=765.4 df=429 p=2.6e-21;
+        Neutrophil Q=782.1 df=377 p=1.6e-30; Lymphocyte Q=829.2 df=454
+        p=2.6e-24), consistent with pleiotropy across the large blood-cell
+        instrument sets. These are exploratory (Section 2.14 tier 3) and the
+        null IVW conclusion is unchanged; Egger intercepts non-significant.
    FIX: plink2 .clumps output uses column "ID" (not "SNP") and has no "F"
         column; the previous parser fell back to all un-clumped variants
         (502->502 etc.). Correctly parsed the ID column now.
