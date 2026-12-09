@@ -109,12 +109,12 @@ Rscript mr_analysis/mr_report_table.R         # full STROBE-MR reporting table
 
 **Observational mediation (DII → hs-CRP → depressive symptom dimensions)**
 
-| Model | Indirect proportion |
+| Model | Indirect proportion (95% CI) |
 |---|---|
-| Somatic, without BMI | 15.2% |
-| Somatic, with BMI | 5.5% |
-| Cognitive, without BMI | 12.4% |
-| Cognitive, with BMI | 5.1% |
+| Somatic, without BMI | 15.1% (9.9–20.4) |
+| Somatic, with BMI | 7.3% (3.8–10.9) |
+| Cognitive, without BMI | 12.9% (5.9–20.0) |
+| Cognitive, with BMI | 7.5% (2.5–12.6) |
 
 **Two-sample MR**
 
