@@ -1,6 +1,6 @@
 PSY-D-26-02386 (R2) — Value-by-value consistency audit log
-Generated: 2026-12-08
-Scope: abstract, Results text, Tables 1-6, figure legends, Supplementary Tables S1-S11,
+Generated: 2026-12-10
+Scope: abstract, Results text, Tables 1-6, figure legends, Supplementary Tables S1-S14,
        cross-checked against final analysis outputs in R2_data_outputs/.
 
 ================================================================================
@@ -79,5 +79,30 @@ Scope: abstract, Results text, Tables 1-6, figure legends, Supplementary Tables 
    hs-CRP missing 1,442 (5.3%); PHQ-9 missing 1,849 (6.8%); overlap 259.
    1,442 + 1,849 - 259 = 3,032 -> final N 24,019.
    VERIFIED against R2_missingness_audit.csv / R2_included_vs_excluded.csv.
+
+11. INDIRECT-EFFECT AME, DELTA METHOD (93_marginal_effects.R)
+   Source: R2_marginal_effects.csv
+   AME_indirect = AME_total - AME_direct (probability scale).
+   somatic_noBMI 0.0025; somatic_BMI 0.0011;
+   cognitive_noBMI 0.0012; cognitive_BMI 0.0007.
+   NOTE: delta-method CIs all cross zero because total/direct AMEs are
+   highly correlated (rho ~ 0.99); the independence assumption overstates
+   the variance. Superseded by the design-based bootstrap (item 12).
+
+12. AME BOOTSTRAP CI (94_ame_bootstrap.R; Table 2 / Section 3.2 / Table S13)
+   Source: R2_ame_bootstrap.csv (Rao-Wu PSU rescaling, 200 draws)
+   somatic_noBMI   0.250 pp (0.202-0.297)
+   somatic_BMI     0.107 pp (0.079-0.138)
+   cognitive_noBMI 0.123 pp (0.088-0.159)
+   cognitive_BMI   0.067 pp (0.042-0.093)
+   All four bootstrap CIs exclude zero. VERIFIED matches Table 2 (2 d.p.).
+
+13. MULTIPLE IMPUTATION SENSITIVITY (95_mi_sensitivity.R; Section 3.2 / Table S14)
+   Source: R2_mi_sensitivity.csv (mice m=10, maxit=10, Rubin pooling)
+   Complete-case vs MI proportion:
+   somatic  15.1% -> 12.7% (noBMI); 7.3% -> 6.2% (BMI)
+   cognitive 12.9% -> 11.5% (noBMI); 7.5% -> 6.6% (BMI)
+   VERIFIED: pooled proportions close to complete-case -> robust to
+   item non-response.
 ================================================================================
 End of audit log.
